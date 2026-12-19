@@ -121,6 +121,27 @@ These were produced with this code and serve as the answer key for the shared ta
 | Kepler-10 b | same, batman + ρ★ prior | 0.83766 d | 1.45 ± 0.02 R⊕ (b = 0.36) | 1.47 R⊕ |
 | π Men c | TESS S1, batman + ρ★ prior | 6.2672 d | 1.92 ± 0.04 R⊕ (b = 0.57) | 2.04 R⊕ |
 
+## Chosen Target: KOI-13b (Kepler-13b)
+### Host Star
+
+- Name: KOI-13 A / Kepler-13A
+
+- KIC ID: 9941662
+
+- Stellar radius: 1.74 ± 0.04 solar radii
+
+- Stellar mass: 1.72 ± 0.10 solar masses
+
+### Exoplanet
+
+- Name: KOI-13b
+
+- Orbital period: 1.763588 ± 0.000001 days
+
+- Planetary radius: 16.95 ± 0.39 Earth radii
+
+**Data source:** https://exoplanetarchive.ipac.caltech.edu/cgi-bin/TblView/nph-tblView?app=ExoTbls&config=PSCompPars
+
 ## Building the guide PDF
 
 ```bash
